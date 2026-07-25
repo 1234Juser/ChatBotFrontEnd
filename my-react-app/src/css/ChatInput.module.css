@@ -1,0 +1,143 @@
+.cardContainer {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 650px;
+    height: 600px;
+    margin: 0 auto;
+    padding: 24px;
+    background-color: #212121;
+    border-radius: 16px;
+    box-sizing: border-box;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+  }
+  
+  .headerTitle {
+    color: #ffffff;
+    font-size: 28px;
+    font-weight: 700;
+    text-align: center;
+    margin: 0 0 20px 0;
+  }
+  
+  .messageList {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    overflow-y: auto;
+    padding-right: 8px;
+    margin-bottom: 16px;
+  }
+  
+  .messageList::-webkit-scrollbar {
+    width: 6px;
+  }
+  
+  .messageList::-webkit-scrollbar-thumb {
+    background-color: #444444;
+    border-radius: 3px;
+  }
+  
+  .messageRow {
+    display: flex;
+    width: 100%;
+  }
+  
+  .userRow {
+    justify-content: flex-start;
+  }
+  
+  .assistantRow {
+    justify-content: flex-end;
+  }
+  
+  .userBubble {
+    max-width: 70%;
+    padding: 12px 18px;
+    background-color: #ffffff;
+    color: #111111;
+    border-radius: 16px;
+    font-size: 14px;
+    line-height: 1.5;
+    white-space: pre-wrap;
+    word-break: break-word;
+  }
+  
+  .assistantBubble {
+    max-width: 70%;
+    padding: 12px 18px;
+    background-color: #5846e0;
+    color: #ffffff;
+    border-radius: 16px;
+    font-size: 14px;
+    line-height: 1.5;
+    white-space: pre-wrap;
+    word-break: break-word;
+  }
+  
+  .loadingBubble {
+    max-width: 70%;
+    padding: 12px 18px;
+    background-color: #383275;
+    color: #cccccc;
+    border-radius: 16px;
+    font-size: 14px;
+  }
+  
+  .errorText {
+    color: #ff6b6b;
+    text-align: center;
+    font-size: 14px;
+    margin-bottom: 10px;
+  }
+  
+  .inputForm {
+    display: flex;
+    align-items: center;
+    background-color: #f1f1f1;
+    border-radius: 30px;
+    padding: 6px 6px 6px 18px;
+  }
+  
+  .textInput {
+    flex: 1;
+    border: none;
+    background: transparent;
+    outline: none;
+    font-size: 14px;
+    color: #111111;
+  }
+  
+  .textInput::placeholder {
+    color: #888888;
+  }
+  
+  .submitButton {
+    padding: 10px 24px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #ffffff;
+    background-color: #5846e0;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+  }
+  
+  .submitButton:hover:not(:disabled) {
+    background-color: #4534c4;
+  }
+  
+  .submitButton:disabled {
+    background-color: #888888;
+    cursor: not-allowed;
+  }
+
+.timestampText {
+  font-size: 11px;
+  margin-top: 6px;
+  opacity: 0.75;
+  text-align: right;
+  line-height: 1;
+}

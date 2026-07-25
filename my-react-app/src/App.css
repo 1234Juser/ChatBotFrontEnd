@@ -1,0 +1,42 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.hero {
+  position: relative;
+  width: 170px;
+  height: 179px;
+  margin: 0 auto 10px auto;
+}
+
+.hero .base {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.hero .framework {
+  position: absolute;
+  top: 28px;
+  left: 69px;
+  width: 32px;
+  height: 32px;
+}
+
+.hero .vite {
+  position: absolute;
+  top: 109px;
+  left: 71px;
+  width: 28px;
+  height: 28px;
+}
