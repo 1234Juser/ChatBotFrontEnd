@@ -110,7 +110,7 @@ export default function ChatContainer(): React.JSX.Element {
 
       const reader = response.body.getReader();
       
-      // ★ stream: true 옵션을 준 TextDecoder를 루프 외부에서 단일 생성하여 바이트 파편 보완
+      // stream: true 옵션을 준 TextDecoder를 루프 외부에서 단일 생성하여 바이트 파편 보완
       const decoder = new TextDecoder('utf-8');
       let isDone = false;
       let buffer = ''; // 불완전하게 수신된 line 보관용 버퍼

@@ -14,14 +14,14 @@ const axiosInstance = axios.create({
 axiosInstance.interceptors.response.use(
   (response) => response,
   (error) => {
-    // 1. 요청 시간 초과 (Timeout) 처리
+    // 요청 시간 초과 (Timeout) 처리
     if (error.code === 'ECONNABORTED') {
       return Promise.reject(
         new Error('요청 시간이 초과되었습니다. 백엔드 서버 응답이 지연되고 있습니다.')
       );
     }
 
-    // 2. 서버로부터 응답이 없는 경우 (네트워크 연결 끊김, 서버 다운, CORS 오류)
+    //  서버로부터 응답이 없는 경우 (네트워크 연결 끊김, 서버 다운, CORS 오류)
     if (!error.response) {
       if (!navigator.onLine) {
         return Promise.reject(
@@ -33,7 +33,7 @@ axiosInstance.interceptors.response.use(
       );
     }
 
-    // 3. HTTP 상태 코드별 에러 메시지 세분화
+    //  HTTP 상태 코드별 에러 메시지 세분화
     const status = error.response.status;
     let customErrorMessage = '요청 처리 중 오류가 발생했습니다.';
 
